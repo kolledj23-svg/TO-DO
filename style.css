@@ -1,0 +1,22 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+input, button {
+    margin: 10px 0;
+    padding: 5px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#taskList li.done {
+    text-decoration: line-through;
+}
+:hover {
+    background-color: #e0e0e0;
+}
